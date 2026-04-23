@@ -1,3 +1,5 @@
+AUTHEUR : NAMSA NKOA GUERSHOM
+
 // ANALYSE CRITIQUE
 //
 // 1. Pourquoi on ne modifie jamais directement une variable en React ?
